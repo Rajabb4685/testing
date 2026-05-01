@@ -1,0 +1,61 @@
+.timeline {
+  position: relative;
+  padding-left: 1.75rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--matcha-light), transparent);
+}
+
+.timeline__item {
+  position: relative;
+  margin-bottom: 2.75rem;
+}
+
+.timeline__item::before {
+  content: '';
+  position: absolute;
+  left: -1.75rem;
+  top: 7px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--pink);
+  border: 2px solid var(--cream);
+  box-shadow: 0 0 0 2px var(--pink-light);
+}
+
+.timeline__date {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--matcha);
+  margin-bottom: 0.3rem;
+}
+
+.timeline__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: var(--text-dark);
+  margin-bottom: 0.2rem;
+}
+
+.timeline__org {
+  font-size: 0.82rem;
+  color: var(--text-soft);
+  margin-bottom: 0.6rem;
+}
+
+.timeline__desc {
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: var(--text-mid);
+  max-width: 560px;
+}
